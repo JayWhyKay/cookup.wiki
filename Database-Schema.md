@@ -1,0 +1,1 @@
+![](https://github.com/JayWhyKay/cookup/blob/main/backend/cookup_db_schema.png)
